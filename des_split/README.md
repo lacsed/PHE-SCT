@@ -263,7 +263,7 @@ gap between rows that it measures: on a host, with a supervisor slowed to
 450 ms per row, the plant sent 168 `NACK`s in 28 steps before this change and
 1 after it.
 
-The version described in the paper, protocol 6, is at commit `760003a`: the
+The version described in the paper is at commit `8214c5b`: the
 supervisor never saw the event (it sent a candidate for every transition of
 every event and the plant kept those of the event that occurred), and on the
 2-cluster tool it took 2058.1 ms per step (mean of 3 runs) and 19.7 s between
