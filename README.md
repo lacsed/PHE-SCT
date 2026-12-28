@@ -14,7 +14,7 @@ observes the events, sends each to the supervisor board encrypted, and applies
 the decisions, so that neither can decrypt alone. The supervisor board signs a
 record of every step, which an auditor can check afterwards. The version
 described in the paper, in which the supervisor board never sees the event, is
-at commit `760003a`.
+at commit `8214c5b`.
 
 | folder | contents |
 |---|---|
